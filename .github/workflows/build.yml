@@ -1,0 +1,16 @@
+name: Build SideStore GrandSlam header module
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build iPhoneOS dylib
+        run: sh build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SideStoreGSHeaders-arm64
+          path: SideStoreGSHeaders.dylib
