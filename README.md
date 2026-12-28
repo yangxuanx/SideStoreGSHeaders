@@ -1,4 +1,6 @@
-# SideStoreGSHeaders 如果LiveContainer版本是3.8.18 看 LC-3.8.18-SideStoreGSHeaders-issue.md
+# SideStoreGSHeaders 
+
+**如果LiveContainer版本是3.8.18 看 LC-3.8.18-SideStoreGSHeaders-issue.md
 
 给 LiveContainer 3.8.16 内置 SideStore 使用的实验性 GrandSlam 请求头模块，用于排查 SideStore / SideSign 登录时的 `-20970`。
 
